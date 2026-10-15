@@ -6,7 +6,7 @@ The planner asks whether declared operations can satisfy a goal given jointly re
 
 ## Select the separate planner runtime
 
-Use a Windows AMD64 Python 3.14 environment with the [locked dependencies](https://github.com/grumpycoffeecup/purple-team-workflow/blob/3fec2a95f43f217c806833f9afe7b944d007ffc4/modules/path_planning/requirements.lock.txt). If it is not already provisioned, create it separately from the workflow environment:
+Use a Windows AMD64 Python 3.14 environment with the [locked dependencies](https://github.com/grumpycoffeecup/purple-team-workflow/blob/34c9469e4c5089744662cf08b342aadc4a647f5f/modules/path_planning/requirements.lock.txt). If it is not already provisioned, create it separately from the workflow environment:
 
 ```powershell
 $bootstrapPython = 'C:\path\to\Python314\python.exe'
@@ -50,4 +50,4 @@ Build the viewer as in [the walkthrough](https://github.com/grumpycoffeecup/purp
 
 The capture uses the checked-in saved report pair named in [provenance](https://github.com/grumpycoffeecup/purple-team-workflow-public/wiki/Evidence). The tutorial produces fresh results with the same consequence checks. **Requirements** exposes AND inputs and alternative methods; selecting a module shows exact saved facts. Expanding a display does not solve again. To change a condition, change a request and invoke the planner explicitly into a new result path.
 
-[Planner contract and standalone calls](https://github.com/grumpycoffeecup/purple-team-workflow/blob/3fec2a95f43f217c806833f9afe7b944d007ffc4/modules/path_planning/README.md) · [Example definitions](https://github.com/grumpycoffeecup/purple-team-workflow/blob/3fec2a95f43f217c806833f9afe7b944d007ffc4/examples/path-planning/README.md) · [Fresh verification records](https://github.com/grumpycoffeecup/purple-team-workflow-public/wiki/Evidence)
+[Planner contract and standalone calls](https://github.com/grumpycoffeecup/purple-team-workflow/blob/34c9469e4c5089744662cf08b342aadc4a647f5f/modules/path_planning/README.md) · [Example definitions](https://github.com/grumpycoffeecup/purple-team-workflow/blob/34c9469e4c5089744662cf08b342aadc4a647f5f/examples/path-planning/README.md) · [Fresh verification records](https://github.com/grumpycoffeecup/purple-team-workflow-public/wiki/Evidence)
