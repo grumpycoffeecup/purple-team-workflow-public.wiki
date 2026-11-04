@@ -46,7 +46,7 @@ $python = Join-Path $repo 'output\docling-venv\Scripts\python.exe'
 if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
 ```
 
-Choose a new environment path if that directory already exists. Package installation uses the network. The tutorials themselves use checked-in source and authored inputs; they do not need PDF models or retrieve the SRA repository again. [Intake setup details](https://github.com/grumpycoffeecup/purple-team-workflow/blob/4786c633b61bf8b769e91d2fc96cbfa23d543c37/modules/material_intake/README.md) explain the separate model provisioning and conversion capabilities. On the owner's host the existing runtime is stored outside the checkout with a local junction; that layout is not a clone prerequisite.
+Choose a new environment path if that directory already exists. Package installation uses the network. The tutorials themselves use checked-in source and authored inputs; they do not need PDF models or retrieve the SRA repository again. [Intake setup details](https://github.com/grumpycoffeecup/purple-team-workflow/blob/4d02ec34b76869a0e16e782a5a56bc29420c882e/modules/material_intake/README.md) explain the separate model provisioning and conversion capabilities. On the owner's host the existing runtime is stored outside the checkout with a local junction; that layout is not a clone prerequisite.
 
 ## Keep outputs and evidence
 
