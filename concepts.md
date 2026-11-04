@@ -17,7 +17,7 @@
 | Confidence target | Desired review/validation depth; never automatically attained by a receiver or syntax check |
 | `not_provided` / unknown | Missing supplied value or missing evidence, retained explicitly rather than guessed |
 
-The minimal shared envelope has `schema_version`, `type`, and a typed `payload`. All defined keys remain present according to their authoritative schema. Refer to [shared contracts](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/planning/blueprint/contracts/README.md) for field definitions; this wiki does not introduce another schema.
+The minimal shared envelope has `schema_version`, `type`, and a typed `payload`. All defined keys remain present according to their authoritative schema. Refer to [shared contracts](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/planning/blueprint/contracts/README.md) for field definitions; this wiki does not introduce another schema.
 
 ## Read status in context
 
@@ -31,18 +31,18 @@ Behavior success, platform acceptance, telemetry collection and detection are se
 
 | Need | Authoritative documentation |
 | --- | --- |
-| Read selected files/public references | [Material intake](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/material_intake/README.md) |
-| Accept source-linked native behavior | [Behavior description](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/behavior_description/README.md) |
-| Define success and complete peers | [Test design](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/test_design/README.md) |
-| Check authored source | [Implementation artifact](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/implementation_artifact/README.md) |
-| Discover compatible preparation | [Composition](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/composition/README.md) |
-| Prepare/export direct files | [Direct delivery](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/direct_delivery/README.md) |
-| Build an executable explicitly | [Go](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/go_build/README.md) / [C++](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/cpp_build/README.md) |
-| Prepare the supported platform wrapper | [SafeBreach package](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/safebreach_package/README.md) |
-| Inspect saved preparation progress | [Preparation status](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/preparation_status/README.md) |
-| Model possible operations | [Path planning](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/path_planning/README.md) |
-| Inspect saved work visually | [Viewer](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/path_planning/viewer/README.md) |
-| Invoke bounded Windows download execution | [Windows executor](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/windows_execution/README.md), requiring its own consent and prerequisites |
-| Use caller-invoked MCP interfaces | [Workflow MCP](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/modules/workflow_mcp/README.md) |
+| Read selected files/public references | [Material intake](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/material_intake/README.md) |
+| Accept source-linked native behavior | [Behavior description](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/behavior_description/README.md) |
+| Define success and complete peers | [Test design](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/test_design/README.md) |
+| Check authored source | [Implementation artifact](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/implementation_artifact/README.md) |
+| Discover compatible preparation | [Composition](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/composition/README.md) |
+| Prepare/export direct files | [Direct delivery](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/direct_delivery/README.md) |
+| Build an executable explicitly | [Go](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/go_build/README.md) / [C++](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/cpp_build/README.md) |
+| Prepare the supported platform wrapper | [SafeBreach package](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/safebreach_package/README.md) |
+| Inspect saved preparation progress | [Preparation status](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/preparation_status/README.md) |
+| Model possible operations | [Path planning](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/path_planning/README.md) |
+| Inspect saved work visually | [Viewer](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/path_planning/viewer/README.md) |
+| Invoke bounded Windows download execution | [Windows executor](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/windows_execution/README.md), requiring its own consent and prerequisites |
+| Use caller-invoked MCP interfaces | [Workflow MCP](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/modules/workflow_mcp/README.md) |
 
-The [calling-agent skill](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/.agents/skills/source-to-peer-tests/SKILL.md) coordinates authored interpretation. There is no separate model service. The [checkpoint](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6aeeae1abba998a28fed4c9522ec976382c03b7c/planning/blueprint/checkpoint.md) records decisions and the next traversal. Continue one coordinated lane; cases exercise reusable modules instead of replacing them with special routes.
+The [calling-agent skill](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/.agents/skills/source-to-peer-tests/SKILL.md) coordinates authored interpretation. There is no separate model service. The [checkpoint](https://github.com/grumpycoffeecup/purple-team-workflow/blob/920ca2fa27e966056e05ad87767698007f63c62e/planning/blueprint/checkpoint.md) records decisions and the next traversal. Continue one coordinated lane; cases exercise reusable modules instead of replacing them with special routes.
