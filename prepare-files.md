@@ -53,6 +53,6 @@ To inspect the exported code as text:
 Get-Content -LiteralPath 'output/wiki/download-case/deliverable/Download-File.ps1' -TotalCount 35
 ```
 
-Stop here for this tutorial. [The module example](https://github.com/grumpycoffeecup/purple-team-workflow/blob/fb2003c0d836f58cb45e7a41ae927a5ff226ca82/examples/powershell-download/README.md) documents separately authorized runtime testing and its required observations. [Composition](https://github.com/grumpycoffeecup/purple-team-workflow/blob/fb2003c0d836f58cb45e7a41ae927a5ff226ca82/modules/composition/README.md) defines discovery and individual module calls.
+Stop here for this tutorial. [The module example](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6a93abcba76a7f5296705bf98a97ec078f191edd/examples/powershell-download/README.md) documents separately authorized runtime testing and its required observations. [Composition](https://github.com/grumpycoffeecup/purple-team-workflow/blob/6a93abcba76a7f5296705bf98a97ec078f191edd/modules/composition/README.md) defines discovery and individual module calls.
 
 [Fresh verification records](https://github.com/grumpycoffeecup/purple-team-workflow-public/wiki/Evidence) · Next: [Plan compatible paths](https://github.com/grumpycoffeecup/purple-team-workflow-public/wiki/path-planning)
